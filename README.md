@@ -1,33 +1,84 @@
-Catch the live running project at https://xanx2-lyaaa-aaaal-qckia-cai.raw.icp0.io/
-
 # Keeper
 
-"Keeper" is a straightforward and efficient note-keeping website designed to provide users with a seamless platform to organize and store their notes. The site focuses on simplicity and user-friendliness, ensuring that users can easily keep track of their thoughts, ideas, and important information. The core functionality of the site revolves around adding and managing notes, and it doesn't overwhelm users with unnecessary features.
+## 📌 Overview
 
-## Features
+A decentralized note-taking application built on the Internet Computer Protocol (ICP) with React frontend and Motoko backend. Users can create, view, and manage notes through a clean interface while leveraging blockchain technology for data persistence.
 
-- The site boasts a clean and intuitive user interface, making it easy for users to navigate and quickly access the features they need.
-- Users can create new notes effortlessly by adding a title and the corresponding text. This straightforward process allows for quick and efficient note-taking.
-- Responsive design for a consistent experience across devices.
+## ✨ Features
 
-## Running the project locally
+- **Note Management**: Create and delete notes with title and content
+- **Material UI**: Clean interface using Material-UI components
+- **Decentralized Storage**: Notes persist on the Internet Computer blockchain
+- **Local Development**: Full-stack development environment with hot reloading
 
-If you want to test your project locally, you can use the following commands:
+## 🧱 Tech Stack
 
-```bash
-# Starts the replica, running in the background
-dfx start --background
+- **Frontend**: React 16.8 with Material-UI 4.6
+- **Backend**: Motoko canister on Internet Computer
+- **Build Tools**: Webpack 5 with TypeScript support
+- **Development**: DFX 0.12.1 for canister management
 
-# Deploys your canisters to the replica and generates your candid interface
-dfx deploy
+## 📂 Project Structure
+
+```
+src/
+├── keeper/                # Motoko canister
+│   └── main.mo            # Backend logic
+├── keeper_assets/         # Frontend assets
+│   ├── assets/            # Static files
+│   └── src/               # React components
+│       ├── components/    # UI components
+│       │   ├── App.jsx    # Root component
+│       │   ├── CreateArea.jsx # Note form
+│       │   └── Note.jsx   # Note display
+├── declarations/          # Auto-generated interfaces
 ```
 
-Once the job completes, your application will be available at `http://localhost:8000?canisterId={asset_canister_id}`.
+## 📸 Screenshots / Demo
 
-Additionally, if you are making frontend changes, you can start a development server with
+Live demo available at:  
+https://xanx2-lyaaa-aaaal-qckia-cai.raw.icp0.io/
+
+## ⚙️ Installation
+
+```bash
+npm install
+```
+
+## 🚀 Usage
+
+### Development Mode
 
 ```bash
 npm start
 ```
 
-Which will start a server at `http://localhost:8080`, proxying API requests to the replica at port 8000.
+### Production Build
+
+```bash
+npm run build
+```
+
+### Local Deployment
+
+1. Start the Internet Computer replica:
+```bash
+dfx start --background
+```
+
+2. Deploy canisters:
+```bash
+dfx deploy
+```
+
+3. Access the application at:
+```
+http://localhost:8000?canisterId={asset_canister_id}
+```
+
+## 🔮 Future Improvements
+
+- Implement note editing functionality
+- Add rich text formatting options
+- Enable note categorization with tags
+- Improve error handling and user feedback
